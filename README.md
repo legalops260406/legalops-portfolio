@@ -1,8 +1,8 @@
-# Izumi — AI-Assisted Legal Operations (UK, Remote)
+# Milly Mandato — AI-Assisted Legal Operations (UK, Remote)
 
-**Founder, ParalegAI Solutions** — UK-based pre-legal document drafting service (launched April 2026)
-Focus: UK Property & Employment Law Workflows (RRA 2025-aligned)
-🌐 [paralegaisolutions.com](https://paralegaisolutions.com) | ✉️ enquiries@paralegaisolutions.com
+**Founder, ParalegAI Solutions** — UK-based pre-legal document drafting service (launched April 2026)  
+Focus: UK property & employment law workflows (aligned with the Renters' Rights Act 2025 — the new law reforming England's private rented sector from May 2026)  
+🌐 paralegaisolutions.com | ✉️ enquiries@paralegaisolutions.com
 
 ---
 
@@ -10,9 +10,9 @@ Focus: UK Property & Employment Law Workflows (RRA 2025-aligned)
 
 I build AI-assisted legal operations workflows for the UK property and employment sectors, helping teams standardise documentation and reduce drafting time without sacrificing compliance.
 
-I am not a solicitor. My work sits at the intersection of **document design, workflow automation, and AI prompt engineering** — translating complex legal processes into structured, repeatable, auditable systems.
+I am not a solicitor. My work sits at the intersection of document design, workflow automation, and AI prompt engineering — translating complex legal processes into structured, repeatable, auditable systems.
 
-Background:
+**Background:**
 - 15+ years of document management and administrative experience across legal, editorial, and logistics sectors (Sony Computer Entertainment, Kadokawa Shoten, Toshiba Logistics — Japan)
 - 9 years based in the UK
 - Sole founder and operator of ParalegAI Solutions since April 2026
@@ -24,10 +24,9 @@ Background:
 
 ### ParalegAI Solutions — Core Service Pipeline
 
-A multi-agent document generation system built with Claude Code (LLM CLI), handling UK residential tenancy documentation under the Renters' Rights Act 2025.
+A multi-agent document generation system built with Claude Code (LLM CLI), handling UK residential tenancy documentation under the Renters' Rights Act 2025 — the primary legislation governing private residential tenancies in England.
 
 **Pipeline architecture:**
-
 ```
 Client Intake (Google Forms)
         ↓
@@ -35,7 +34,7 @@ Client Intake (Google Forms)
         ↓
   Specialist Drafter      ← generates jurisdiction-specific document
         ↓
-  SRA Compliance Auditor  ← checks against RRA 2025 requirements
+  Compliance Auditor      ← checks against RRA 2025 requirements and UK regulatory standards
         ↓
   Reuse Agent             ← extracts reusable clauses for future drafts
         ↓
@@ -45,31 +44,31 @@ Client Intake (Google Forms)
 This pipeline moved document production from manual drafting to a semi-automated, standardised workflow — reducing per-document time while maintaining RRA 2025 compliance at every output gate.
 
 **Documents produced:**
-- Assured Periodic Tenancy (APT) — RRA 2025 compliant ✅
-- Deed of Variation (DoV) ✅
-- Form 4A (Tenancy Agreement) ✅
-- Rent Arrears Letters + Section 8 Notice pipeline 🔨 in build
+- Assured Periodic Tenancy (APT) — standard UK periodic residential tenancy under RRA 2025 ✅
+- Deed of Variation (DoV) — contract amendment deed ✅
+- Form 4A (tenancy agreement in prescribed statutory format) ✅
+- Rent arrears letter series + Section 8 notice pipeline (UK housing law eviction grounds) 🔨 in build
 
 **Tech stack:**
 - Claude Code (LLM CLI) + CLAUDE.md behavioural rules
 - Google Forms (structured intake)
 - Google Workspace
 - Notion (client-facing service pages)
-- Perplexity (browser-based regulatory research — real-time UK legal verification)
+- Perplexity (real-time browser-based research tool for checking current UK regulations)
 
 ---
 
 ## How I Work
 
-- All pipelines designed for **async, solo operation**
+- All pipelines designed for async, solo operation
 - Every agent has a defined role, error-handling rules, and compliance checkpoints
 - Prompt files are versioned and stored locally
 - Regulatory updates verified via Perplexity before any pipeline change
 
 **Design principles:**
-1. Human review at every output gate — AI drafts, human approves
-2. Compliance first — RRA 2025 requirements baked into every prompt layer
-3. Auditability — all decisions logged, all versions tracked
+- Human review at every output gate — AI drafts, human approves
+- Compliance first — RRA 2025 requirements (UK renters' rights and tenancy rules) baked into every prompt layer
+- Auditability — all decisions logged, all versions tracked
 
 ---
 
@@ -106,5 +105,4 @@ This pipeline moved document production from manual drafting to a semi-automated
 
 ---
 
-*All client data is confidential. Prompt files and CLAUDE.md are not published in this repository.*
-*This README reflects work completed as of June 2026 and will be updated as the pipeline expands.*
+*All client data is confidential. Prompt files and CLAUDE.md are not published in this repository. This README reflects work completed as of June 2026 and will be updated as the pipeline expands.*
