@@ -1,8 +1,8 @@
-# Milly Mandato — AI-Assisted Legal Operations (UK, Remote)
+# Milly Mandato — AI Workflow Designer / Legal Operations Specialist (UK, Remote)
 
 **Founder, ParalegAI Solutions** — UK-based pre-legal document drafting service (launched April 2026)  
 Focus: UK property & employment law workflows (aligned with the Renters' Rights Act 2025 — the new law reforming England's private rented sector from May 2026)  
-🌐 paralegaisolutions.com | ✉️ enquiries@paralegaisolutions.com
+🌐 paralegaisolutions.com | ✉️ creatizpippo0704@gmail.com
 
 ---
 
@@ -79,7 +79,7 @@ This pipeline moved document production from manual drafting to a semi-automated
   - Rent arrears letter series
   - Section 8 notice pipeline
 - 🔨 Intake form system (hybrid Google Forms design)
-- ⏳ Employment document pack (Workplace AI Use Policy) — Q3 2026
+- ⏳ Employment document pack (Workplace AI Use Policy) — scoped and planned for Q3 2026
 
 ---
 
