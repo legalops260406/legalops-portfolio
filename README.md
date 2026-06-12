@@ -1,4 +1,4 @@
-# Milly Mandato — AI Workflow Designer / Legal Operations Specialist (UK, Remote)
+# Izumi Mandato — AI Workflow Designer / Legal Operations Specialist (UK, Remote)
 
 **Founder, ParalegAI Solutions** — UK-based pre-legal document drafting service (launched April 2026)  
 Focus: UK property & employment law workflows (aligned with the Renters' Rights Act 2025 — the new law reforming England's private rented sector from May 2026)  
