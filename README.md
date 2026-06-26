@@ -53,13 +53,15 @@ This pipeline moved document production from manual drafting to a semi-automated
 - Claude Code (LLM CLI) + CLAUDE.md behavioural rules
 - Google Forms (structured intake)
 - Google Workspace
-- Notion (client-facing service pages)
+- Notion (product detail pages and payment hub)
+- Stripe (payment processing)
+- Carrd (landing page)
 - Perplexity (real-time browser-based research tool for checking current UK regulations)
 
 ---
 
 ## How I Work
-
+- Landing pages are built in Carrd, with each service linking to a Notion-based product detail page. From there, clients can proceed directly to Stripe checkout — the entire flow from information to payment is handled through a self-built, no-code funnel.
 - All pipelines designed for async, solo operation
 - Every agent has a defined role, error-handling rules, and compliance checkpoints
 - Prompt files are versioned and stored locally
